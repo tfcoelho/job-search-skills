@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "candidate": "Maya Lindqvist (fictional)",
+  "role": "Senior Supply Chain Analyst",
+  "company": "Norvik Foods",
+  "date": "2026-01-15",
+  "cv_file": "maya-after.docx"
+ },
+ "scorecard": [
+  {
+   "id": "K1",
+   "type": "knockout",
+   "text": "Allowed to work in the EU",
+   "status": "pass",
+   "quote": "you are allowed to work in the EU",
+   "note": "EU citizen, she told us"
+  },
+  {
+   "id": "K2",
+   "type": "knockout",
+   "text": "Fluent English",
+   "status": "pass",
+   "quote": "Fluent English",
+   "note": "Stated in the CV"
+  },
+  {
+   "id": "R1",
+   "type": "must",
+   "text": "Has owned a demand forecast",
+   "quote": "Own our demand forecast for 2,000 chilled products",
+   "cv": 4,
+   "cv_evidence": "Built the weekly demand forecast for 600 fresh products",
+   "person": 4,
+   "person_evidence": "E01: built the weekly forecast for 600 fresh products; buyers order from it",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R2",
+   "type": "must",
+   "text": "Strong SQL and Python",
+   "quote": "Strong SQL and Python",
+   "cv": 3,
+   "cv_evidence": "in Python and SQL; dbt models on Postgres",
+   "person": 3,
+   "person_evidence": "E01 and E02: forecast in Python, models in SQL",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R3",
+   "type": "must",
+   "text": "Replaces spreadsheets with data pipelines",
+   "quote": "Replace planning spreadsheets with maintained data pipelines",
+   "cv": 3,
+   "cv_evidence": "Moved stock reporting from Excel to dbt models",
+   "person": 3,
+   "person_evidence": "E02: moved stock reporting to dbt, retiring 11 spreadsheets, in a team of 3",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R4",
+   "type": "must",
+   "text": "Gets planners and buyers to trust the numbers",
+   "quote": "so that they trust and use the forecasts",
+   "cv": 4,
+   "cv_evidence": "Worked beside the buyers every Monday for three months",
+   "person": 4,
+   "person_evidence": "E01: sat with buyers weekly until they dropped their own sheets",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R5",
+   "type": "must",
+   "text": "Five or more years in analytics",
+   "quote": "5+ years in analytics, ideally in food or retail",
+   "cv": 4,
+   "cv_evidence": "2019 to present, logistics and retail",
+   "person": 4,
+   "person_evidence": "E01, E03",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R6",
+   "type": "must",
+   "text": "Can coach a junior analyst",
+   "quote": "Coach one junior analyst",
+   "cv": 2,
+   "cv_evidence": "Supported two interns through their SQL projects",
+   "person": 2,
+   "person_evidence": "E05: supported two interns",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R7",
+   "type": "nice",
+   "text": "dbt or similar",
+   "quote": "dbt or similar",
+   "cv": 3,
+   "cv_evidence": "dbt models on Postgres",
+   "person": 3,
+   "person_evidence": "E02",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R8",
+   "type": "nice",
+   "text": "Short shelf-life products",
+   "quote": "experience with short shelf-life products",
+   "cv": 3,
+   "cv_evidence": "fresh products; perishable products in the headline",
+   "person": 4,
+   "person_evidence": "E01: flowers last about 7 days",
+   "note": "",
+   "fix": ""
+  },
+  {
+   "id": "R9",
+   "type": "nice",
+   "text": "Danish",
+   "quote": "Danish",
+   "cv": 0,
+   "cv_evidence": "",
+   "person": "U",
+   "note": "Swedish is native, so reading Danish may be possible.",
+   "fix": "Ask."
+  }
+ ],
+ "level": [
+  {
+   "name": "Scope",
+   "cv": 3,
+   "role": 4,
+   "why": "One forecast in use across the business."
+  },
+  {
+   "name": "Autonomy",
+   "cv": 4,
+   "role": 4,
+   "why": "She set the approach."
+  },
+  {
+   "name": "Complexity",
+   "cv": 3,
+   "role": 3,
+   "why": "Known methods, new setting."
+  },
+  {
+   "name": "Influence",
+   "cv": 3,
+   "role": 4,
+   "why": "Changed how buyers work."
+  },
+  {
+   "name": "Ownership",
+   "cv": 4,
+   "role": 4,
+   "why": "Answers for the waste result."
+  }
+ ],
+ "quality": {
+  "evidence": {
+   "rating": 3,
+   "why": "Strong for the forecast. The line about interns has no result yet."
+  },
+  "relevance": {
+   "rating": 4,
+   "why": "The main match comes first."
+  },
+  "clarity": {
+   "rating": 4,
+   "why": "Plain and specific."
+  },
+  "structure": {
+   "rating": 4,
+   "why": "Title, dates and results are easy to find."
+  },
+  "language": {
+   "rating": 4,
+   "why": "No errors found."
+  }
+ },
+ "skim": {
+  "seen": "A supply chain analyst who forecasts perishable products and cut waste.",
+  "missing": "How she would handle 2,000 products."
+ },
+ "lines": [],
+ "actions": [
+  {
+   "priority": 1,
+   "title": "Prepare the coaching question",
+   "detail": "It is the one real gap. Have the intern story ready, and say what you would do differently as a manager."
+  }
+ ],
+ "questions": [
+  "Can you read or follow Danish?",
+  "Which parts of the warehouse project were yours, besides the data tests?",
+  "Did you ever set goals or give reviews for the interns?"
+ ],
+ "risks": [
+  {
+   "concern": "She has only forecast 600 products. We have 2,000.",
+   "answer": "The method is the same; the harder part was getting buyers to use it. Say what you would check first at the larger scale."
+  },
+  {
+   "concern": "Has she ever led anyone?",
+   "answer": "Not formally. She supported two interns and wants to do more. Say so directly."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Vacancy text (fictional)"
+  },
+  {
+   "title": "Evidence bank, built by interview"
+  }
+ ]
+}

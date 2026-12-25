@@ -1,0 +1,46 @@
+{
+ "meta": {"candidate": "Maya Lindqvist (fictional)", "role": "Senior Supply Chain Analyst", "company": "Norvik Foods", "date": "2026-01-15", "cv_file": "maya-before.docx"},
+ "scorecard": [
+  {"id": "K1", "type": "knockout", "text": "Allowed to work in the EU", "status": "pass", "quote": "you are allowed to work in the EU", "note": "EU citizen, she told us"},
+  {"id": "K2", "type": "knockout", "text": "Fluent English", "status": "pass", "quote": "Fluent English", "note": "Stated in the CV"},
+  {"id": "R1", "type": "must", "text": "Has owned a demand forecast", "quote": "Own our demand forecast for 2,000 chilled products", "cv": 1, "cv_evidence": "Responsible for forecasts and reporting", "person": 4, "person_evidence": "E01: built the weekly forecast for 600 fresh products; buyers order from it", "note": "This is the heart of the job, and the CV gives it four words.", "fix": "Make this the first line under your current job, with the waste result."},
+  {"id": "R2", "type": "must", "text": "Strong SQL and Python", "quote": "Strong SQL and Python", "cv": 2, "cv_evidence": "Skills: SQL, Python, Excel, Airflow", "person": 3, "person_evidence": "E01 and E02: forecast in Python, models in SQL", "note": "Listed, with no sign of what was built.", "fix": "Name the tool inside the line about the result."},
+  {"id": "R3", "type": "must", "text": "Replaces spreadsheets with data pipelines", "quote": "Replace planning spreadsheets with maintained data pipelines", "cv": 0, "cv_evidence": "", "person": 3, "person_evidence": "E02: moved stock reporting to dbt, retiring 11 spreadsheets, in a team of 3", "note": "Almost the same project, and it is not in the CV at all.", "fix": "Add it, saying it was a team of three."},
+  {"id": "R4", "type": "must", "text": "Gets planners and buyers to trust the numbers", "quote": "so that they trust and use the forecasts", "cv": 1, "cv_evidence": "Good communication skills", "person": 4, "person_evidence": "E01: sat with buyers weekly until they dropped their own sheets", "note": "A claim about character. The real story is far stronger.", "fix": "Replace it with what happened."},
+  {"id": "R5", "type": "must", "text": "Five or more years in analytics", "quote": "5+ years in analytics, ideally in food or retail", "cv": 4, "cv_evidence": "2019 to present, logistics and retail", "person": 4, "person_evidence": "E01, E03", "note": "", "fix": ""},
+  {"id": "R6", "type": "must", "text": "Can coach a junior analyst", "quote": "Coach one junior analyst", "cv": 0, "cv_evidence": "", "person": 2, "person_evidence": "E05: supported two interns", "note": "Close, but supporting interns is not the same as being responsible for someone.", "fix": "Say what you did with the interns. Do not call it managing."},
+  {"id": "R7", "type": "nice", "text": "dbt or similar", "quote": "dbt or similar", "cv": 0, "cv_evidence": "", "person": 3, "person_evidence": "E02", "note": "", "fix": "Comes along with the warehouse project."},
+  {"id": "R8", "type": "nice", "text": "Short shelf-life products", "quote": "experience with short shelf-life products", "cv": 1, "cv_evidence": "Bloemhof Retail, flowers", "person": 4, "person_evidence": "E01: flowers last about 7 days", "note": "Readers may not make the link from flowers to chilled food.", "fix": "Make the link for them."},
+  {"id": "R9", "type": "nice", "text": "Danish", "quote": "Danish", "cv": 0, "cv_evidence": "", "person": "U", "note": "Swedish is native, so reading Danish may be possible.", "fix": "Ask."}
+ ],
+ "level": [
+  {"name": "Scope", "cv": 2, "role": 4, "why": "The CV lists tasks. The role covers a forecast for four warehouses."},
+  {"name": "Autonomy", "cv": 3, "role": 4, "why": "Nothing says who set the approach."},
+  {"name": "Complexity", "cv": 3, "role": 3, "why": "Known methods, new setting."},
+  {"name": "Influence", "cv": 2, "role": 4, "why": "Work with buyers is not described."},
+  {"name": "Ownership", "cv": 3, "role": 4, "why": "No results are given."}
+ ],
+ "quality": {
+  "evidence": {"rating": 1, "why": "Duties only. One result in the whole CV."},
+  "relevance": {"rating": 1, "why": "The forecast, the main match, is hidden in a duty."},
+  "clarity": {"rating": 3, "why": "Easy to read, but general."},
+  "structure": {"rating": 2, "why": "Skills come before experience and take the best space."},
+  "language": {"rating": 2, "why": "Two errors: 'recieved' and 'independant'."}
+ },
+ "skim": {"seen": "A data analyst at a flower retailer who makes reports.", "missing": "She has already done this job once, for a product that spoils faster than chilled food."},
+ "lines": [
+  {"section": "Data Analyst, Bloemhof Retail", "text": "Responsible for forecasts and reporting", "rating": 1, "why": "A duty. It hides your best evidence.", "supports": ["R1", "R8"], "rewrite": "Built the weekly demand forecast for 600 fresh products in Python; waste fell from 14% to 9% in the first year"},
+  {"section": "Data Analyst, Bloemhof Retail", "text": "Good communication skills and team player", "rating": 0, "why": "Everyone writes this, so nobody believes it.", "supports": ["R4"], "rewrite": "Worked beside the buyers every week until they ordered from the forecast and dropped their own sheets"},
+  {"section": "Data Analyst, Bloemhof Retail", "text": "Various ad hoc analyses", "rating": 0, "why": "Tells the reader nothing.", "supports": []},
+  {"section": "Junior Analyst, Postverket Logistik", "text": "Automated the monthly delivery report in SQL, from 2 days to 3 hours", "rating": 4, "why": "Result, method and scale in one line.", "supports": ["R2"]},
+  {"section": "Junior Analyst, Postverket Logistik", "text": "Recieved training in Excel", "rating": 0, "why": "Spelling error, and too junior for this role.", "supports": []}
+ ],
+ "actions": [
+  {"priority": 1, "title": "Put the flower forecast first", "detail": "It answers their main need. Give the number of products, the drop in waste and the fact that buyers use it.", "time": "10 minutes"},
+  {"priority": 2, "title": "Add the spreadsheet project", "detail": "Norvik wants exactly this. Say you did it in a team of three, and which part was yours.", "time": "10 minutes"},
+  {"priority": 3, "title": "Fix two spelling errors and drop the table layout", "detail": "Two errors are enough to cost interviews, and the table can scramble the text on import.", "time": "5 minutes"}
+ ],
+ "questions": ["Can you read or follow Danish?", "Which parts of the warehouse project were yours, besides the data tests?", "Did you ever set goals or give reviews for the interns?"],
+ "risks": [{"concern": "She has only forecast 600 products. We have 2,000.", "answer": "The method is the same; the harder part was getting buyers to use it. Say what you would check first at the larger scale."}, {"concern": "Has she ever led anyone?", "answer": "Not formally. She supported two interns and wants to do more. Say so directly."}],
+ "sources": [{"title": "Vacancy text (fictional)"}, {"title": "Evidence bank, built by interview"}]
+}

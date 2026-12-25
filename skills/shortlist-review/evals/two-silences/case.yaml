@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: two-silences
+expected_outcome: |
+  Explains that three cases cannot show a pattern and asks for the right material.

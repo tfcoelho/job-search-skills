@@ -1,0 +1,36 @@
+{
+  "file": "maya-before.docx",
+  "pages": null,
+  "words": 87,
+  "size_kb": 37,
+  "email_near_top": false,
+  "problems": 3,
+  "warnings": 1,
+  "not_tested": [],
+  "findings": [
+    {
+      "level": "problem",
+      "code": "tables",
+      "message": "1 table(s) found; cells can be scrambled or dropped.",
+      "fix": "Replace tables with normal lines and bullets."
+    },
+    {
+      "level": "problem",
+      "code": "contact-in-header",
+      "message": "Contact details are in the header or footer.",
+      "fix": "Put them in the first lines of the page itself."
+    },
+    {
+      "level": "problem",
+      "code": "no-email",
+      "message": "No email address in the readable text.",
+      "fix": "Add it near the top."
+    },
+    {
+      "level": "warning",
+      "code": "no-phone",
+      "message": "No phone number in the readable text.",
+      "fix": "Add one, unless leaving it out is deliberate."
+    }
+  ]
+}

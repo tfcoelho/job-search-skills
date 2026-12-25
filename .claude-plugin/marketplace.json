@@ -1,0 +1,1 @@
+{"name": "shortlist", "description": "The Shortlist job-search pack", "owner": {"name": "Tiago Coelho"}, "plugins": [{"name": "shortlist", "source": "./", "description": "Job-search skills built on hiring evidence, with every claim traced to a fact"}]}

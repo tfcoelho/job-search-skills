@@ -1,0 +1,2 @@
+[{"name": "Norvik (fictional)", "currency": "EUR", "monthly": 4600, "months": 12, "holiday_pct": 8, "bonus_target": 4000, "bonus_likelihood": 0.5, "employer_pension": 4200, "hours_week": 40, "leave_days": 25, "commute_cost_month": 160, "commute_hours_week": 5},
+ {"name": "Stay (fictional)", "currency": "EUR", "monthly": 4300, "months": 13, "holiday_pct": 8, "employer_pension": 3000, "hours_week": 36, "leave_days": 28, "commute_cost_month": 40, "commute_hours_week": 2}]

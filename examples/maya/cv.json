@@ -1,0 +1,19 @@
+{
+ "name": "Maya Lindqvist", "headline": "Supply chain data analyst: demand forecasting for perishable products",
+ "contact": ["Utrecht, Netherlands", "maya@example.com", "+31 6 0000 0000"],
+ "summary": {"text": "I build forecasts that buyers order from. At Bloemhof, waste on fresh flowers fell from 14% to 9% in the first year of the forecast, and I helped move stock reporting out of spreadsheets.", "evidence": ["E01", "E02"]},
+ "sections": [
+  {"title": "Experience", "entries": [
+   {"title": "Data Analyst", "org": "Bloemhof Retail", "location": "Utrecht", "dates": "March 2021 to present", "evidence": ["E01"], "bullets": [
+     {"text": "Built the weekly demand forecast for 600 fresh products in Python and SQL; waste fell from 14% to 9% in its first year", "evidence": ["E01"]},
+     {"text": "Worked beside the buyers every Monday for three months until they ordered from the forecast and dropped their own sheets", "evidence": ["E01"]},
+     {"text": "Moved stock reporting from Excel to dbt models on Postgres in a team of three, retiring 11 spreadsheets; wrote the data tests", "evidence": ["E02"]},
+     {"text": "Supported two interns through their SQL projects", "evidence": ["E05"]}]},
+   {"title": "Junior Analyst", "org": "Postverket Logistik", "location": "Malmö", "dates": "August 2019 to February 2021", "evidence": ["E03"], "bullets": [
+     {"text": "Automated the monthly delivery report in SQL, from 2 days of work to 3 hours", "evidence": ["E03"]}]}]},
+  {"title": "Education", "entries": [{"title": "MSc Industrial Engineering", "org": "Lund University", "dates": "2017 to 2019", "evidence": ["E04"], "bullets": [{"text": "Thesis on inventory planning", "evidence": ["E04"]}]}]},
+  {"title": "Skills", "lines": [
+    {"label": "Data", "text": "Python, SQL, dbt, Airflow, Postgres", "evidence": ["E01", "E02"]},
+    {"label": "Languages", "text": "Swedish (native), English (fluent), Dutch (B1)", "evidence": ["E01"]}]}
+ ]
+}

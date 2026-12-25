@@ -1,0 +1,20 @@
+{
+ "person": {"name": "Maya Lindqvist", "headline": "Supply chain data analyst", "email": "maya@example.com", "phone": "+31 6 0000 0000", "location": "Utrecht, Netherlands", "links": []},
+ "preferences": {"roles": ["Senior supply chain analyst"], "locations": ["Utrecht"], "work_mode": "hybrid", "languages": [{"name": "Swedish", "level": "native"}, {"name": "English", "level": "fluent"}, {"name": "Dutch", "level": "B1"}], "work_authorisation": "EU citizen", "minimum_pay": "", "start": "two months' notice", "deal_breakers": [], "priorities": []},
+ "evidence": [
+  {"id": "E01", "kind": "role", "title": "Data Analyst", "org": "Bloemhof Retail", "start": "2021-03", "end": "present",
+   "facts": ["Built the weekly demand forecast for fresh flowers in Python; buyers now order from it", "Sat with buyers every Monday for three months until they dropped their own sheets", "Flowers last about 7 days, so over-ordering is thrown away"],
+   "numbers": [{"value": "600", "what": "products forecast"}, {"value": "14% to 9%", "what": "waste, first year compared with the year before"}],
+   "skills": ["Python", "SQL", "Airflow", "forecasting"], "contribution": "led", "confidence": "stated", "source": "interview", "private": false},
+  {"id": "E02", "kind": "project", "title": "Stock data warehouse", "org": "Bloemhof Retail", "start": "2023", "end": "2024",
+   "facts": ["Moved stock reporting from Excel to dbt models on Postgres, in a team of 3", "Wrote the data tests"],
+   "numbers": [{"value": "11", "what": "spreadsheets retired"}], "skills": ["dbt", "SQL", "Postgres"], "contribution": "contributed", "confidence": "stated", "source": "interview", "private": false},
+  {"id": "E03", "kind": "role", "title": "Junior Analyst", "org": "Postverket Logistik", "start": "2019-08", "end": "2021-02",
+   "facts": ["Reported delivery times for the Malmo depot", "Automated the monthly report in SQL"], "numbers": [{"value": "2 days to 3 hours", "what": "time to make the monthly report"}],
+   "skills": ["SQL", "Excel"], "contribution": "led", "confidence": "documented", "source": "old CV", "private": false},
+  {"id": "E04", "kind": "education", "title": "MSc Industrial Engineering", "org": "Lund University", "start": "2017", "end": "2019", "facts": ["Thesis on inventory planning"], "numbers": [], "skills": [], "contribution": "led", "confidence": "documented", "source": "old CV", "private": false},
+  {"id": "E05", "kind": "story", "title": "Mentoring", "org": "Bloemhof Retail", "start": "2024", "end": "2025", "facts": ["Supported two interns on their SQL projects"], "numbers": [], "skills": ["mentoring"], "contribution": "supported", "confidence": "stated", "source": "interview", "private": false},
+  {"id": "E06", "kind": "story", "title": "Team conflict", "org": "Bloemhof Retail", "start": "2022", "end": "2022", "facts": ["Asked to move teams"], "numbers": [], "skills": [], "contribution": "led", "confidence": "stated", "source": "interview", "private": true}
+ ],
+ "voice": {"samples": ["Flowers are unforgiving. Order too many and you watch them die."], "avoid": ["passionate"]}
+}
