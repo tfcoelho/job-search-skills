@@ -2,7 +2,7 @@
 import copy, json, subprocess, sys, tempfile, unittest, zipfile
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
-for s in ("score", "tailor", "scout", "review", "offer"): sys.path.insert(0, str(R / f"skills/shortlist-{s}/scripts"))
+for s in ("score", "tailor", "scout", "review", "offer"): sys.path.insert(0, str(R / f"skills/job-search-{s}/scripts"))
 import compare_offers, cv_check, fetch_boards, score_cv, tracker, trace_check
 EX = R / "examples/maya"
 load = lambda n: json.loads((EX / n).read_text(encoding="utf-8"))

@@ -6,18 +6,18 @@ Without persistent storage, hand over the files and ask for them back next time.
 
 ```
 job-search/
-  profile.json             evidence bank and preferences   (shortlist-profile)
-  companies.json           employers to watch               (shortlist-scout)
-  seen.json                listings already shown           (shortlist-scout)
-  tracker.csv              every application and outcome    (shortlist-review)
+  profile.json             evidence bank and preferences   (job-search-profile)
+  companies.json           employers to watch               (job-search-scout)
+  seen.json                listings already shown           (job-search-scout)
+  tracker.csv              every application and outcome    (job-search-review)
   applications/
     2026-01-15-acme-data-scientist/
       vacancy.md           full advert, URL, date saved; adverts disappear
-      assessment.json      judgements                       (shortlist-score)
+      assessment.json      judgements                       (job-search-score)
       dashboard.html       the score, to look at
-      cv.json  cv.docx     tailored CV                      (shortlist-tailor)
-      letter.md            letter                           (shortlist-letter)
-      prep.md  debrief.md  interview notes                  (shortlist-interview)
+      cv.json  cv.docx     tailored CV                      (job-search-tailor)
+      letter.md            letter                           (job-search-letter)
+      prep.md  debrief.md  interview notes                  (job-search-interview)
 ```
 
 This folder holds personal data. Never commit it to a public repository.

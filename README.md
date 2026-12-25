@@ -1,11 +1,11 @@
-# Shortlist
+# Job Search Skills
 
-Job-search skills for Claude. They cover the whole path from "what should I aim for" to
+A pack of ten skills for Claude. It covers the whole path from "what should I aim for" to
 "should I take this offer".
 
 ![A CV scored against a vacancy](docs/dashboard.png)
 
-Most CV tools count matching keywords. Shortlist scores each requirement twice: what your
+Most CV tools count matching keywords. This pack scores each requirement twice: what your
 **CV shows**, and what **you have**. In the example above, the CV shows 30 out of 100 and
 the person has at least 80. That gap can be fixed this evening. A gap in the person
 cannot, and it helps to know which one you are looking at.
@@ -14,16 +14,16 @@ cannot, and it helps to know which one you are looking at.
 
 | Skill | What you get |
 |---|---|
-| `shortlist` | Where to start, a full application run, a weekly plan |
-| `shortlist-profile` | An interview that turns your experience into a bank of facts |
-| `shortlist-scout` | Open jobs by field and place, checked and ranked, weekly if you like |
-| `shortlist-score` | Your CV against a vacancy: fit, level, line by line, in a dashboard |
-| `shortlist-tailor` | A CV fitted to the vacancy, as clean Word and PDF files |
-| `shortlist-letter` | Letters and form answers that sound like you |
-| `shortlist-linkedin` | A profile that gets found, and messages to the right people |
-| `shortlist-interview` | Likely questions, your stories, graded mock interviews |
-| `shortlist-review` | Where your applications stall, and one thing to change |
-| `shortlist-offer` | Pay research, offers side by side, a polite negotiation |
+| `job-search` | Where to start, a full application run, a weekly plan |
+| `job-search-profile` | An interview that turns your experience into a bank of facts |
+| `job-search-scout` | Open jobs by field and place, checked and ranked, weekly if you like |
+| `job-search-score` | Your CV against a vacancy: fit, level, line by line, in a dashboard |
+| `job-search-tailor` | A CV fitted to the vacancy, as clean Word and PDF files |
+| `job-search-letter` | Letters and form answers that sound like you |
+| `job-search-linkedin` | A profile that gets found, and messages to the right people |
+| `job-search-interview` | Likely questions, your stories, graded mock interviews |
+| `job-search-review` | Where your applications stall, and one thing to change |
+| `job-search-offer` | Pay research, offers side by side, a polite negotiation |
 
 Two agents check the result: `cold-reader` sees only the CV and the vacancy, as a
 recruiter would. `claim-checker` looks for overstatement.
@@ -45,20 +45,20 @@ Pick **one** of these ways. Using two gives you every skill twice.
 ### A. Everything, from inside Claude Code
 
 ```
-/plugin marketplace add tfcoelho/shortlist
-/plugin install shortlist@shortlist
+/plugin marketplace add tfcoelho/job-search-skills
+/plugin install job-search-skills@job-search-skills
 ```
 
 This brings all ten skills and both agents. Their names start with the pack's name, for
-example `/shortlist:shortlist-score`.
+example `/job-search-skills:job-search-score`.
 
 ### B. Only the skills you want
 
 Download the repository once:
 
 ```bash
-git clone https://github.com/tfcoelho/shortlist.git
-cd shortlist
+git clone https://github.com/tfcoelho/job-search-skills.git
+cd job-search-skills
 ```
 
 No git? Use **Code > Download ZIP** on the GitHub page and unzip it. Then run the line for
@@ -66,16 +66,16 @@ each skill you want:
 
 | Skill | Command |
 |---|---|
-| Start here, plans the rest | `python install.py shortlist` |
-| Fact bank about you | `python install.py shortlist-profile` |
-| Finding jobs | `python install.py shortlist-scout` |
-| CV score and dashboard | `python install.py shortlist-score` |
-| Tailored CV | `python install.py shortlist-tailor` |
-| Letters and form answers | `python install.py shortlist-letter` |
-| LinkedIn and contacts | `python install.py shortlist-linkedin` |
-| Interview practice | `python install.py shortlist-interview` |
-| Learning from rejections | `python install.py shortlist-review` |
-| Offers and pay | `python install.py shortlist-offer` |
+| Start here, plans the rest | `python install.py job-search` |
+| Fact bank about you | `python install.py job-search-profile` |
+| Finding jobs | `python install.py job-search-scout` |
+| CV score and dashboard | `python install.py job-search-score` |
+| Tailored CV | `python install.py job-search-tailor` |
+| Letters and form answers | `python install.py job-search-letter` |
+| LinkedIn and contacts | `python install.py job-search-linkedin` |
+| Interview practice | `python install.py job-search-interview` |
+| Learning from rejections | `python install.py job-search-review` |
+| Offers and pay | `python install.py job-search-offer` |
 | **All ten, plus both agents** | `python install.py --all` |
 
 On macOS and Linux the command may be `python3`. You can name several skills in one line.
@@ -95,7 +95,7 @@ is my CV for this?"*
 
 ### Update or remove
 
-- **A**: `/plugin marketplace update shortlist`, or `/plugin uninstall shortlist@shortlist`.
+- **A**: `/plugin marketplace update job-search-skills`, or `/plugin uninstall job-search-skills@job-search-skills`.
 - **B**: `git pull`, then the same command with `--force`. This replaces your copy, including
   any edits you made to it. To remove a skill, delete its folder from `.claude/skills/`.
 

@@ -11,13 +11,13 @@ import re, shutil, sys, zipfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REFS = {
-    "shortlist": ["evidence", "truth-rules", "files"], "shortlist-profile": ["truth-rules", "files"],
-    "shortlist-scout": ["truth-rules", "files"], "shortlist-score": ["evidence", "employer-view", "truth-rules", "files"],
-    "shortlist-tailor": ["employer-view", "truth-rules", "files"], "shortlist-letter": ["evidence", "truth-rules", "files"],
-    "shortlist-linkedin": ["evidence", "truth-rules"], "shortlist-interview": ["evidence", "employer-view", "truth-rules", "files"],
-    "shortlist-review": ["truth-rules", "files"], "shortlist-offer": ["evidence", "truth-rules"],
+    "job-search": ["evidence", "truth-rules", "files"], "job-search-profile": ["truth-rules", "files"],
+    "job-search-scout": ["truth-rules", "files"], "job-search-score": ["evidence", "employer-view", "truth-rules", "files"],
+    "job-search-tailor": ["employer-view", "truth-rules", "files"], "job-search-letter": ["evidence", "truth-rules", "files"],
+    "job-search-linkedin": ["evidence", "truth-rules"], "job-search-interview": ["evidence", "employer-view", "truth-rules", "files"],
+    "job-search-review": ["truth-rules", "files"], "job-search-offer": ["evidence", "truth-rules"],
 }
-SCRIPTS = {"shortlist-score": ["cv_check"], "shortlist-tailor": ["cv_check", "trace_check"], "shortlist-letter": ["trace_check"]}
+SCRIPTS = {"job-search-score": ["cv_check"], "job-search-tailor": ["cv_check", "trace_check"], "job-search-letter": ["trace_check"]}
 
 bad = []
 for name in sorted(p.name for p in (ROOT / "skills").iterdir() if p.is_dir()):

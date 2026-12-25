@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Install Shortlist skills into Claude Code. Works on macOS, Linux and Windows.
+"""Install Job Search Skills into Claude Code. Works on macOS, Linux and Windows.
 
   python install.py --all                          every skill and both agents
-  python install.py shortlist-score shortlist-tailor   only these
+  python install.py job-search-score job-search-tailor   only these
   python install.py --all --project path/to/folder  for one project only
   python install.py --list                         show what is available
 
